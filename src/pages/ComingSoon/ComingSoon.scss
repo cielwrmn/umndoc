@@ -1,0 +1,242 @@
+.coming-soon {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0056b3 0%, #003366 100%);
+  color: white;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  overflow-x: hidden;
+  position: relative;
+
+  .background-elements {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    overflow: hidden;
+    z-index: 1;
+
+    .circle {
+      position: absolute;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.1);
+    }
+
+    .circle-1 {
+      width: 300px;
+      height: 300px;
+      top: -150px;
+      right: -100px;
+      animation: float 20s infinite ease-in-out;
+    }
+
+    .circle-2 {
+      width: 200px;
+      height: 200px;
+      bottom: 100px;
+      left: -50px;
+      animation: float 15s infinite ease-in-out reverse;
+    }
+
+    .circle-3 {
+      width: 150px;
+      height: 150px;
+      top: 50%;
+      right: 30%;
+      background: rgba(255, 215, 0, 0.15);
+      animation: float 25s infinite ease-in-out;
+    }
+  }
+
+  .container {
+    position: relative;
+    z-index: 2;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem;
+
+    @media (max-width: 768px) {
+      padding: 1rem;
+    }
+  }
+
+  .logo-section {
+    text-align: center;
+    margin-bottom: 3rem;
+    padding-top: 2rem;
+
+    .umn-logo {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 1rem;
+
+      .umn-text {
+        font-size: 3.5rem;
+        font-weight: 800;
+        background: linear-gradient(90deg, #ffffff 0%, #ffd700 100%);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+      }
+
+      .doc-text {
+        font-size: 3.5rem;
+        font-weight: 800;
+        color: #ffd700;
+      }
+    }
+
+    .subtitle {
+      font-size: 1.2rem;
+      letter-spacing: 3px;
+      color: rgba(255, 255, 255, 0.8);
+    }
+  }
+
+  .main-content {
+    text-align: center;
+
+    .title {
+      display: flex;
+      flex-direction: column;
+      font-size: 3rem;
+      margin-bottom: 1.5rem;
+
+      .title-part-2 {
+        color: #ffd700;
+      }
+    }
+
+    .description {
+      margin-bottom: 2rem;
+      color: rgba(255, 255, 255, 0.9);
+    }
+  }
+
+  /* 🔥 COUNTDOWN BARU */
+  .countdown-modern {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+    margin: 3rem 0;
+    flex-wrap: wrap;
+
+    .time-box {
+      background: rgba(255, 255, 255, 0.08);
+      backdrop-filter: blur(12px);
+      padding: 1.5rem 1.8rem;
+      border-radius: 18px;
+      text-align: center;
+      min-width: 90px;
+      transition: all 0.3s ease;
+      animation: pulse 1s infinite;
+
+      span {
+        display: block;
+        font-size: 2.5rem;
+        font-weight: bold;
+        color: #ffd700;
+        font-family: 'Courier New', monospace;
+      }
+
+      small {
+        font-size: 0.7rem;
+        color: rgba(255, 255, 255, 0.7);
+      }
+
+      &:hover {
+        transform: translateY(-5px) scale(1.05);
+      }
+    }
+
+    .separator {
+      font-size: 2rem;
+      font-weight: bold;
+      color: #ffd700;
+      animation: blink 1s infinite;
+    }
+  }
+
+  // .footer {
+  //   margin-top: 3rem;
+  //   text-align: center;
+  //   font-size: 0.9rem;
+  // }
+  .footer {
+    margin-top: 4rem;
+    padding-top: 2rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+
+    .footer-content {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+
+      @media (max-width: 768px) {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .copyright {
+        color: rgba(255, 255, 255, 0.7);
+        font-size: 0.9rem;
+      }
+
+      .footer-links {
+        display: flex;
+        gap: 2rem;
+
+        @media (max-width: 768px) {
+          gap: 1rem;
+          flex-wrap: wrap;
+          justify-content: center;
+        }
+
+        a {
+          color: rgba(255, 255, 255, 0.8);
+          text-decoration: none;
+          transition: color 0.3s ease;
+          font-size: 0.9rem;
+
+          &:hover {
+            color: #ffd700;
+          }
+        }
+      }
+    }
+  }
+}
+
+@keyframes blink {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.3;
+  }
+}
+
+@keyframes pulse {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.05);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+@keyframes float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-20px);
+  }
+}

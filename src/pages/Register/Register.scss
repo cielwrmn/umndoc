@@ -1,0 +1,369 @@
+// Register.scss - Versi untuk Modal dan Page
+
+// Common styles untuk kedua versi
+.register-form {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+
+  @media (max-width: 768px) {
+    gap: 1.5rem;
+  }
+
+  .form-section {
+    .section-title {
+      font-size: 1.125rem;
+      font-weight: 600;
+      color: #2d3748;
+      margin-bottom: 1rem;
+      padding-bottom: 0.5rem;
+      border-bottom: 2px solid #FFD700;
+
+      @media (max-width: 768px) {
+        font-size: 1rem;
+        margin-bottom: 0.75rem;
+      }
+    }
+  }
+
+  .crew-select {
+    margin-bottom: 1rem;
+
+    .select-input {
+      width: 100%;
+      padding: 0.625rem 0.875rem;
+      border: 2px solid #e2e8f0;
+      border-radius: 8px;
+      font-size: 0.875rem;
+      color: #2d3748;
+      background-color: white;
+      transition: all 0.2s ease;
+      outline: none;
+
+      &:focus {
+        border-color: #FFD700;
+        box-shadow: 0 0 0 3px rgba(255, 215, 0, 0.1);
+      }
+
+      &.error {
+        border-color: #e53e3e;
+      }
+
+      @media (max-width: 768px) {
+        padding: 0.5rem 0.75rem;
+        font-size: 0.8125rem;
+      }
+    }
+
+    .error-text {
+      font-size: 0.75rem;
+      color: #e53e3e;
+      margin-top: 0.25rem;
+    }
+  }
+
+  .crew-info {
+    background-color: #f8f9fa;
+    border-radius: 8px;
+    padding: 1rem;
+    border: 1px solid #e2e8f0;
+
+    @media (max-width: 768px) {
+      padding: 0.75rem;
+    }
+
+    .info-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 0.75rem;
+
+      @media (max-width: 768px) {
+        grid-template-columns: 1fr;
+        gap: 0.5rem;
+      }
+    }
+
+    .info-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 0.375rem 0;
+
+      @media (max-width: 768px) {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.125rem;
+      }
+    }
+
+    .info-label {
+      font-size: 0.75rem;
+      font-weight: 500;
+      color: #718096;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    .info-value {
+      font-size: 0.875rem;
+      font-weight: 600;
+      color: #2d3748;
+    }
+  }
+
+  .form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+
+    @media (max-width: 768px) {
+      grid-template-columns: 1fr;
+      gap: 0.75rem;
+    }
+  }
+
+  .form-actions {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid #e2e8f0;
+
+    @media (max-width: 768px) {
+      flex-direction: column;
+      gap: 0.75rem;
+    }
+
+    .register-button {
+      min-width: 120px;
+
+      @media (max-width: 768px) {
+        width: 100%;
+      }
+    }
+  }
+}
+
+// Styling khusus untuk page version
+.register-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 100%);
+  padding: 1rem;
+
+  @media (max-width: 768px) {
+    padding: 0.5rem;
+  }
+
+  .register-card {
+    width: 100%;
+    max-width: 800px;
+    margin: 1rem;
+
+    @media (max-width: 768px) {
+      margin: 0.5rem;
+      padding: 1rem !important;
+    }
+  }
+
+  .register-header {
+    text-align: center;
+    margin-bottom: 2rem;
+    padding-bottom: 1.5rem;
+    border-bottom: 1px solid #e2e8f0;
+
+    @media (max-width: 768px) {
+      margin-bottom: 1.5rem;
+      padding-bottom: 1rem;
+    }
+  }
+}
+
+// Styling khusus untuk modal version
+.register-modal-wrapper {
+  padding: 0.25rem; // Sedikit padding untuk modal
+
+  .register-modal-content {
+    // Header untuk modal version (jika diperlukan)
+    .modal-header-inner {
+      text-align: center;
+      margin-bottom: 1.5rem;
+      padding-bottom: 1rem;
+      border-bottom: 1px solid #e2e8f0;
+
+      @media (max-width: 768px) {
+        margin-bottom: 1rem;
+        padding-bottom: 0.75rem;
+      }
+
+      h2 {
+        font-size: 1.25rem;
+        font-weight: 600;
+        color: #2d3748;
+        margin-bottom: 0.25rem;
+      }
+
+      p {
+        font-size: 0.875rem;
+        color: #718096;
+      }
+    }
+
+    // Penyesuaian untuk form di dalam modal
+    .register-form {
+      max-height: 70vh; // Batas tinggi untuk scroll di modal
+      overflow-y: auto;
+      padding-right: 0.5rem; // Space untuk scrollbar
+
+      // Custom scrollbar
+      &::-webkit-scrollbar {
+        width: 6px;
+      }
+
+      &::-webkit-scrollbar-track {
+        background: #f1f1f1;
+        border-radius: 3px;
+      }
+
+      &::-webkit-scrollbar-thumb {
+        background: #c1c1c1;
+        border-radius: 3px;
+
+        &:hover {
+          background: #a8a8a8;
+        }
+      }
+
+      .form-section {
+        &:last-of-type {
+          margin-bottom: 0.5rem; // Kurangi margin bottom untuk yang terakhir
+        }
+      }
+
+      .form-actions {
+        padding-top: 1rem;
+        border-top: 1px solid #e2e8f0;
+        margin-top: 0.5rem;
+        position: sticky;
+        bottom: 0;
+        background: white;
+        padding-bottom: 0.5rem;
+      }
+    }
+  }
+}
+
+// Responsive adjustments untuk modal
+@media (max-width: 768px) {
+  .register-modal-wrapper {
+    .register-modal-content {
+      .register-form {
+        max-height: 60vh;
+        
+        .form-grid {
+          grid-template-columns: 1fr;
+        }
+        
+        .form-actions {
+          flex-direction: column;
+          
+          .register-button {
+            width: 100%;
+          }
+        }
+      }
+    }
+  }
+}
+
+// Tambahan styling untuk InputField komponen jika ada di dalam modal
+.modal .input-field {
+  width: 100%;
+}
+
+.modal .input-label {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #4a5568;
+  margin-bottom: 0.375rem;
+  display: block;
+}
+
+.modal .input-error {
+  font-size: 0.75rem;
+  color: #e53e3e;
+  margin-top: 0.25rem;
+}
+
+// Untuk select role di modal
+.modal select.select-input {
+  width: 100%;
+  padding: 0.625rem 0.875rem;
+  border: 2px solid #e2e8f0;
+  border-radius: 8px;
+  font-size: 0.875rem;
+  color: #2d3748;
+  background-color: white;
+  cursor: pointer;
+  transition: border-color 0.2s ease;
+
+  &:focus {
+    border-color: #FFD700;
+    outline: none;
+  }
+
+  option {
+    padding: 0.5rem;
+  }
+}
+
+// Loading state untuk modal
+.register-loading {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 200px;
+  color: #4a5568;
+  font-size: 0.875rem;
+
+  .loading-spinner {
+    width: 20px;
+    height: 20px;
+    border: 2px solid #e2e8f0;
+    border-top-color: #FFD700;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+    margin-right: 0.5rem;
+  }
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+// Success message styling
+.register-success {
+  text-align: center;
+  padding: 2rem;
+
+  .success-icon {
+    color: #38a169;
+    font-size: 3rem;
+    margin-bottom: 1rem;
+  }
+
+  h3 {
+    color: #2d3748;
+    margin-bottom: 0.5rem;
+  }
+
+  p {
+    color: #718096;
+    margin-bottom: 1.5rem;
+  }
+}
