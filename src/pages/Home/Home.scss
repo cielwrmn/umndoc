@@ -1,8 +1,10 @@
+@import 'https://fonts.googleapis.com/css2?family=League+Spartan:wght@100..900&family=Zalando+Sans:ital,wght@0,200..900;1,200..900&display=swap';
+
 .Home {}
 
 body {
     font-family: 'Zalando Sans', 'Open Sans', sans-serif !important;
-    font-size: 16pt;
+    font-size: 18pt;
 }
 
 *,
@@ -67,7 +69,7 @@ p{
 }
 
 .homeBackground::before{
-    background-image: url('/content/homebg.JPG');
+    background-image: url('../../assets/homebg.jpg');
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -110,7 +112,9 @@ p{
 /* skills */
 #skills{
     text-align: center;
-    padding: 6rem 2rem;
+    max-width: 100%;
+    margin: 0;
+    padding: 6rem 3rem;
     background-color: #facc15;
 }
 
@@ -187,7 +191,7 @@ p{
 }
 
 .tab{
-    display: none;
+    display: none !important;
 }
 
 
@@ -307,7 +311,7 @@ p{
 }
 
 .callbackBackground::before{
-    background-image: url('/content/contactbg.JPG');
+    background-image: url('../../assets/contactbg.jpg');
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;

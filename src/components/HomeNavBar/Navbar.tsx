@@ -4,6 +4,7 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { Navbar, Nav, Container } from 'react-bootstrap';
 
+import logo from '../../assets/logo_umndoc.jpeg';
 
 import 'bootstrap/dist/css/bootstrap.min.css';
 
@@ -13,11 +14,11 @@ const MainNavbar = () => {
             <Container fluid>
                 
                 {/* Logo and Brand Name */}
-                <Navbar.Brand href="#home" className="heading2 me-auto">
+                <Navbar.Brand href="../pages/Home/#home" className="heading2 me-auto">
                     <img 
-                        src="./assets/logo_umndoc.jpeg" 
+                        src= {logo} 
                         alt="" width="30" height="30" 
-                        className="d-inline-block align-text-top" 
+                        className="d-inline-block align-text-top navbarLogo" 
                         style={{ borderRadius: '100%' }}
                     />
                     UMN DOCUMENTATION

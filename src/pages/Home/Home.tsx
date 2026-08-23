@@ -8,6 +8,20 @@ import Footer from '../../components/Footer/Footer';
 import { Link } from 'react-router-dom';
 import 'bootstrap/dist/css/bootstrap.min.css';
 
+// importing photos from assets folder
+import videoIcon from '../../assets/icons/1-video.png';
+import photoIcon from '../../assets/icons/2-photo.png';
+import broadcastIcon from '../../assets/icons/3-broadcast.png';
+import editIcon from '../../assets/icons/4-edit.png';
+import igIcon from '../../assets/icons/5-ig.png';
+import lineIcon from '../../assets/icons/6-line.png';
+import wisuda from '../../assets/porto/wisudaxxx.png';
+import sts from '../../assets/porto/sts2025.jpg';
+import simulGempa from '../../assets/porto/simulgempa.jpg';
+import ufest from '../../assets/porto/ufest.jpg';
+import nikon from '../../assets/porto/nikon_im3.jpeg';
+import pekantara from '../../assets/porto/pekantara.jpeg';
+
 const Home = () => {
   // state to hold the typing text (Title)
   const [typewriterText, setTypewriterText] = useState('');
@@ -62,7 +76,7 @@ const Home = () => {
       <Row className="skillsRow">
         <Col lg={3} md={6} className="skillCard">
           <img 
-            src="/content/icons/1-video.png" 
+            src={videoIcon} 
             alt="Videography Icon" 
             className="icon skillImage1"
           />
@@ -73,7 +87,7 @@ const Home = () => {
         </Col>
         <Col lg={3} md={6} className="skillCard">
           <img 
-            src="/content/icons/2-photo.png" 
+            src={photoIcon} 
             alt="Photography Icon" 
             className="icon skillImage2"
           />
@@ -84,7 +98,7 @@ const Home = () => {
         </Col>
         <Col lg={3} md={6} className="skillCard">
           <img 
-            src="/content/icons/3-broadcast.png" 
+            src={broadcastIcon} 
             alt="Broadcast Icon" 
             className="icon skillImage1"
           />
@@ -95,7 +109,7 @@ const Home = () => {
         </Col>
         <Col lg={3} md={6} className="skillCard">
           <img 
-            src="/content/icons/4-edit.png" 
+            src={editIcon}
             alt="Editing Icon" 
             className="icon skillImage2"
           />
@@ -134,7 +148,7 @@ const Home = () => {
           <div className="tab__content">
             <Col md={6} className="tab__thumbnail">
               <img 
-                src="/content/porto/wisudaxxx.png" 
+                src={wisuda} 
                 alt="Wisuda XXX" 
                 className="portofolioImage" 
               />
@@ -150,7 +164,7 @@ const Home = () => {
           <div className="tab__content">
             <Col md={6} className="tab__thumbnail">
               <img 
-                src="/content/porto/sts2025.jpg" 
+                src={sts} 
                 alt="STS 2025" 
                 className="portofolioImage stsImage" 
                 />
@@ -162,11 +176,95 @@ const Home = () => {
               </p>
             </Col>
           </div>
+          <div className="tab__content">
+            <Col md={6} className="tab__thumbnail">
+              <img 
+                src={simulGempa} 
+                alt="Simulasi Gempa" 
+                className="portofolioImage"
+              />
+            </Col>
+            <Col md={6} className="tab__content__text">
+              <h2 className="heading2">Video Simulasi Gempa</h2>
+              <p className="tab__text">
+                Simulasi Gempa merupakan kegiatan rutin Universitas Multimedia Nusantara yang bertujuan meningkatkan kesiapsiagaan seluruh civitas akademika dalam menghadapi situasi darurat. Pada kegiatan ini, UMNDoc bertugas mendokumentasikan seluruh rangkaian simulasi melalui foto dan video sebagai kebutuhan dokumentasi institusi serta publikasi. Dokumentasi dilakukan untuk memastikan setiap tahapan simulasi terdokumentasi secara lengkap dan profesional.
+                        
+              </p>
+            </Col>
+          </div>
+
+          <div className="tab__content">
+            <Col md={6} className="tab__thumbnail">
+              <img 
+                src={ufest} 
+                alt="UFEST 2025" 
+                className="portofolioImage" 
+              />
+            </Col>
+            <Col md={6} className="tab__content__text">
+              <h2 className="heading2">UFEST 2025</h2>
+              <p className="tab__text">
+                Konser UMN Festival (UFEST) merupakan salah satu acara hiburan terbesar di Universitas Multimedia Nusantara yang menghadirkan penampilan musisi dan berbagai pertunjukan untuk mahasiswa maupun masyarakat umum. Acara ini melibatkan produksi berskala besar dengan koordinasi berbagai divisi agar seluruh rangkaian acara berjalan lancar. UMNDoc berperan dalam mengelola dokumentasi foto dan video, broadcasting, serta operasional teknis untuk mendukung kebutuhan publikasi dan memastikan setiap momen konser terdokumentasi secara profesional.
+
+              </p>
+            </Col>
+          </div>
+
+          <div className="tab__content">
+            <Col md={6} className="tab__thumbnail">
+              <img 
+                src={nikon} 
+                alt="Seminar IM3 x Nikon 2025" 
+                className="portofolioImage"
+              />
+            </Col>
+            <Col md={6} className="tab__content__text">
+              <h2 className="heading2">Seminar IM3 x Nikon</h2>
+              <p className="tab__text">
+                Seminar Photography IM3 x Nikon 2025 merupakan seminar fotografi hasil kolaborasi IM3 dan Nikon yang diselenggarakan di Universitas Multimedia Nusantara and UMNDoc. Kegiatan ini menghadirkan sesi berbagi materi, workshop, serta praktik langsung mengenai teknik fotografi dari fotografer profesional Nikon. UMNDoc berperan dalam mendokumentasikan seluruh rangkaian acara melalui foto dan video untuk kebutuhan dokumentasi serta publikasi.
+
+              </p>
+            </Col>
+          </div>
+
+          <div className="tab__content">
+            <Col md={6} className="tab__thumbnail">
+              <img 
+                src={pekantara} 
+                alt="Pekantara 2025" 
+                className="portofolioImage"
+              />
+              
+            </Col>
+            <Col md={6} className="tab__content__text">
+              <h2 className="heading2">Acara UMN</h2>
+              <p className="tab__text">
+                Berbagai Acara Universitas Multimedia Nusantara juga didukung oleh UMNDoc dalam kebutuhan dokumentasi, mulai dari Pekantara, Student Mobility, Career Building, Entrepreneur Week, hingga RIS Expo. Selain acara berskala besar, UMNDoc turut mendokumentasikan berbagai kegiatan akademik, institusional, dan kemahasiswaan melalui foto dan video untuk mendukung kebutuhan dokumentasi serta publikasi universitas.
+
+              </p>
+            </Col>
+          </div>
 
         </div>
       </Container>
     </section>
 
+    {/* Callback Section */}
+    <section id="callback" className="callbackBackground">
+        <Container className="callbackWrap">
+            <h1 className="heading1 ctaHeading">INTERESTED?</h1>
+            <Row className="ctaRow">
+                <Col md={6} className="partner ctaContent">
+                    <h3 className="heading3">Work with Us</h3>
+                    <a href="/partnership" className="ctaButton">PARTNERSHIP</a>
+                </Col>
+                <Col md={6} className="crew ctaContent">
+                    <h3 className="heading3">Join Us</h3>
+                    <a href="/crewmember" className="ctaButton">CREW MEMBER</a>
+                </Col>
+            </Row>
+        </Container>
+    </section>
     
     {/* Contact Section */}
     <section id="contact">
@@ -176,14 +274,14 @@ const Home = () => {
           <Col xs="auto" className="contactIcon">
             <a href="https://www.instagram.com/umndocumentation" className="igIcon contactLogo">
               <img
-                src="/content/icons/5-ig.png"
+                src={igIcon}
                 alt="Instagram Icon" />
             </a>
           </Col>
           <Col xs="auto" className="contactIcon">
             <a href="https://line.me/ti/p/%40278uroum" className="lineIcon contactLogo">
               <img
-                src="/content/icons/6-line.png"
+                src={lineIcon}
                 alt="Line Icon" />
             </a>
           </Col>
