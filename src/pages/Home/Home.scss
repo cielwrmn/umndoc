@@ -1,1 +1,373 @@
 .Home {}
+
+body {
+    font-family: 'Zalando Sans', 'Open Sans', sans-serif !important;
+    font-size: 16pt;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+.titleText{
+    font-family: 'League Spartan', sans-serif;
+    font-weight: 900;
+    font-size: 7rem;
+}
+
+.heading1{
+    font-family: 'League Spartan', sans-serif;
+    font-size: 3rem;
+    font-weight: 700;
+    text-align: center;
+}
+
+.heading2 {
+    font-size: 2rem;
+    font-weight: bold;
+}
+
+h3{
+    font-family: 'League Spartan', sans-serif;
+    font-size: 2rem;
+    font-weight: 600;
+    text-align: center;
+}
+
+p{
+    text-align: justify;
+}
+
+@keyframes fadeIn{
+    from { opacity: 0;}
+    to { opacity: 1;}
+}
+
+.fadeIn{
+    animation: fadeIn 3s ease-in;
+}
+
+/* home page */
+#home{
+    padding: 12rem 3rem;
+    color: #f5f5f5;
+    margin: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    max-width: 100%;
+    background-color: #1a1a1a;
+}
+
+.homeBackground{
+    position: relative;
+    isolation: isolate;
+}
+
+.homeBackground::before{
+    background-image: url('/content/homebg.JPG');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    opacity: 0.3;
+}
+
+
+.title{
+    text-align: center;
+    margin: 3rem;
+    overflow-wrap: break-word;
+    min-width: 0;
+}
+
+.title h1{
+    color: #facc15;
+}
+
+.homeText{
+    color: #f5f5f5;
+}
+
+/* about us */
+#about{
+    padding: 6rem 3rem;
+    align-items: center;
+}
+
+.aboutText{
+    text-align: justify;
+    margin: 3% 12%;
+    font-size: 15pt;
+}
+
+/* skills */
+#skills{
+    text-align: center;
+    padding: 6rem 2rem;
+    background-color: #facc15;
+}
+
+.skillsHeading{
+    margin: 2rem 0 4rem 0;
+}
+
+.skillsRow{
+    padding: 0 4rem;
+}
+
+.skillCard{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 2rem 0;
+}
+
+.skillCard:hover{
+    transform: scale(1.1);
+    transition: transform 0.5s ease-in-out;
+
+}
+
+.skillTitle{
+    margin-bottom: 1rem;
+}
+
+.skillImage2{
+    width: 118px;
+    height: 118px;
+    align-items: center;
+    justify-content: center;
+    margin: 5px 0;
+}
+
+.skillDescription{
+    text-align: justify;
+    margin: 0 2rem;
+}
+
+/* porto */
+#portofolio{
+    padding: 5rem;
+    background-color: #1a1a1a;
+}
+
+.portofolioHeading{
+    color: #f5f5f5;
+}
+
+.portoWrapper{
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+:root{
+    --max-tab: 6;
+    --tab-wrap-border-radius: 10px;
+}
+
+.tab-wrap{
+    transition: 0.3s box-shadow ease;
+    border-radius: var(--tab-wrap-border-radius);
+    display: flex;
+    flex-wrap: wrap;
+    position: relative;
+    width: 100%;
+    margin-top: 2rem;
+
+    &:hover {
+    box-shadow: 0 12px 23px rgba(0, 0, 0, 0.23), 0 10px 10px rgba(0, 0, 0, 0.19);
+  }
+}
+
+.tab{
+    display: none;
+}
+
+
+.tab + label{
+    flex: 0 0 170px;
+    min-width: 0;
+    padding: 15px 14px;
+    background: #f5f5f5;
+    color: #333;
+    cursor: pointer;
+    user-select: none;
+    text-align: center;
+    border: 1px solid #ddd;
+    border-bottom: none;
+    transition: .3s;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+/* tab styling */
+
+.tab:first-of-type + label{
+    border-radius: var(--tab-wrap-border-radius) 0 0 0;
+}
+
+.tab:not(:first-of-type):not(:last-of-type) + label{
+    border-radius: 0;
+}
+
+.tab:last-of-type + label{
+    border-radius: 0 var(--tab-wrap-border-radius) 0 0;
+}
+
+.tab + label:hover{
+    background: #fafafa;
+}
+
+.tab:checked + label{
+    background: white;
+    font-weight: 600;
+    border-bottom: 1px solid white;
+    z-index: 2;
+}
+
+.tab__content{
+    display: none;
+    width: 100%;
+    padding: 5rem;
+    border: 1px solid #ddd;
+    border-radius: 0 var(--tab-wrap-border-radius) var(--tab-wrap-border-radius) var(--tab-wrap-border-radius);
+    background: white;
+    order: 99;
+}
+
+/* showing active content */
+
+#tab1:checked ~ .tab__content:nth-of-type(1){
+    display: flex;
+}
+
+#tab2:checked ~ .tab__content:nth-of-type(2){
+    display: flex;
+}
+
+#tab3:checked ~ .tab__content:nth-of-type(3){
+    display: flex;
+}
+
+#tab4:checked ~ .tab__content:nth-of-type(4){
+    display: flex;
+}
+
+#tab5:checked ~ .tab__content:nth-of-type(5){
+    display: flex;
+}
+
+#tab6:checked ~ .tab__content:nth-of-type(6){
+    display: flex;
+}
+
+.tab__thumbnail img{
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 8px;
+    object-fit: cover;
+}
+
+.tab__content__text{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin: 0 5% 0 5%;
+}
+
+.tab__text{
+    line-height: 1.7;
+    margin-right: 5%;
+}
+
+
+/* callback */
+#callback{
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    padding: 12% 5%;
+    margin: 0;
+    display: flex;
+}
+
+.callbackBackground{
+    position: relative;
+    isolation: isolate;
+    background-color: #1a1a1a;
+}
+
+.callbackBackground::before{
+    background-image: url('/content/contactbg.JPG');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    opacity: 0.2;
+}
+
+.callbackWrap{
+    background-color: #facc15;
+    border-radius: 10px;
+    padding: 6rem 0;
+}
+
+.ctaHeading{
+    margin-bottom: 5%;
+}
+
+.ctaButton{
+    display: inline-block;
+    padding: 12px 32px;
+    background: #f5f5f5;
+    color: #1a1a1a;
+    text-decoration: none;
+    border-radius: 10px;
+    font-weight: bold;
+    transition: 0.2s ease;
+}
+
+.ctaButton:hover{
+    background: #d9d9d9;
+    color: #1a1a1a;
+}
+
+/* contact us */
+.contactPage{
+    padding: 3rem;
+    background-color: #facc15;
+    color: #1a1a1a;
+    text-align: center;
+    justify-content: center;
+}
+
+.contactContent{
+    margin: 0;
+}
+
+.contactHeading{
+    font-size:2rem;
+}
+
+.contactIcon{
+    transform: scale(0.3);
+}
+
+.contactIcon:hover{
+    transform: scale(0.4);
+    transition: transform 0.5s ease-in-out;
+}
+
