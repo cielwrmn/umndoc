@@ -4,6 +4,7 @@ import {
   AssignmentManagement, 
   CrewManagement, 
   Dashboard, 
+  Home,
   JobRoleManagement, 
   Login, 
   NotFound, 
@@ -16,7 +17,7 @@ import {
 const MainRoutes = () => (
   <Routes>
     {/* 1. PUBLIC ROUTES - HARUS DULUAN */}
-    <Route path="/" element={<ComingSoon />} />
+    <Route path="/" element={<Home />} />
     <Route path="/login" element={<Login />} />
     <Route path="/register" element={<Register />} />
     
