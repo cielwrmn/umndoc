@@ -4,7 +4,7 @@
 
 body {
     font-family: 'Zalando Sans', 'Open Sans', sans-serif !important;
-    font-size: 18pt;
+    font-size: 16pt;
 }
 
 *,
@@ -27,7 +27,8 @@ body {
 }
 
 .heading2 {
-    font-size: 2rem;
+    font-family: 'Zalando Sans', 'Open Sans', sans-serif !important;
+    font-size: 23pt;
     font-weight: bold;
 }
 
@@ -53,7 +54,7 @@ p{
 
 /* home page */
 #home{
-    padding: 12rem 3rem;
+    padding: 14rem 3rem;
     color: #f5f5f5;
     margin: 0;
     display: flex;

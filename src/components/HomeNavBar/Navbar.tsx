@@ -9,12 +9,20 @@ import logo from '../../assets/logo_umndoc.jpeg';
 import 'bootstrap/dist/css/bootstrap.min.css';
 
 const MainNavbar = () => {
+    // function to handle smooth scrolling to sections
+    const scrollToSection = (id: string) => {
+        const element = document.getElementById(id);
+        if (element) {
+            element.scrollIntoView({ behavior: 'smooth' });
+        }
+    };
+
     return (
         <Navbar expand="lg" variant="light" style={{ backgroundColor: '#FFEEAD' }}>
             <Container fluid>
                 
                 {/* Logo and Brand Name */}
-                <Navbar.Brand href="../pages/Home/#home" className="heading2 me-auto">
+                <Navbar.Brand href="../pages/Home/#home" className="navbarHeading me-auto">
                     <img 
                         src= {logo} 
                         alt="" width="30" height="30" 
@@ -31,13 +39,19 @@ const MainNavbar = () => {
                 <Navbar.Collapse id="basic-navbar-nav">
                     <Nav className="ms-auto">
                         <Nav.Item>
-                            <Nav.Link href="#about">About Us</Nav.Link>
+                            <Nav.Link onClick={() => scrollToSection('about')} className="navbarLink">
+                                About Us
+                            </Nav.Link>
                         </Nav.Item>
                         <Nav.Item>
-                            <Nav.Link href="#portofolio">Our Portfolio</Nav.Link>
+                            <Nav.Link onClick={() => scrollToSection('portofolio')} className="navbarLink">
+                                Our Portfolio
+                            </Nav.Link>
                         </Nav.Item>
                         <Nav.Item>
-                            <Nav.Link href="#contact">Contact Us</Nav.Link>
+                            <Nav.Link onClick={() => scrollToSection('contact')} className="navbarLink">
+                                Contact Us
+                            </Nav.Link>
                         </Nav.Item>
                     </Nav>
                 </Navbar.Collapse>

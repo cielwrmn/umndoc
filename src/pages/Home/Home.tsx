@@ -1,5 +1,3 @@
-import './Home.scss';
-
 import React, { useState, useEffect } from 'react';
 import { Container, Row, Col } from 'react-bootstrap';
 
@@ -7,6 +5,7 @@ import MainNavbar from '../../components/HomeNavBar/Navbar';
 import Footer from '../../components/Footer/Footer';
 import { Link } from 'react-router-dom';
 import 'bootstrap/dist/css/bootstrap.min.css';
+import './Home.scss';
 
 // importing photos from assets folder
 import videoIcon from '../../assets/icons/1-video.png';
