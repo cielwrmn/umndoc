@@ -3,6 +3,7 @@ import './Navbar.scss';
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { Navbar, Nav, Container } from 'react-bootstrap';
+import {useNavigate} from 'react-router-dom';
 
 import logo from '../../assets/logo_umndoc.jpeg';
 
@@ -17,12 +18,17 @@ const MainNavbar = () => {
         }
     };
 
+    const navigate = useNavigate();
+    const handleGoToPublicSite = () => {
+        navigate('/', { replace: true })
+    };
+
     return (
         <Navbar expand="lg" variant="light" style={{ backgroundColor: '#FFEEAD' }}>
             <Container fluid>
                 
                 {/* Logo and Brand Name */}
-                <Navbar.Brand href="../pages/Home/#home" className="navbarHeading me-auto">
+                <Navbar.Brand onClick={handleGoToPublicSite} className="navbarHeading me-auto">
                     <img 
                         src= {logo} 
                         alt="" width="30" height="30" 
