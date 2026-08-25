@@ -27,6 +27,16 @@ const Home = () => {
   const [typewriterText, setTypewriterText] = useState('');
   const fullText = "UMN Documentation...";
 
+  // useEffect to handle alert for mobile device usage
+  useEffect(() => {
+        // check if screen width is less than 768 px
+        const isMobile = window.innerWidth <= 768;
+        if (isMobile){
+            alert("This Website isn't compatible for viewing from mobile devices yet. Please switch to your desktop device instead.");
+            
+        }
+    }, []);
+
   // useEffect to handle the typing effect
   useEffect(() => {
     let i = 0;
