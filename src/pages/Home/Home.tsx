@@ -3,7 +3,6 @@ import { Container, Row, Col } from 'react-bootstrap';
 
 import MainNavbar from '../../components/HomeNavBar/Navbar';
 import Footer from '../../components/Footer/Footer';
-import { Link } from 'react-router-dom';
 import { useNavigate } from 'react-router-dom';
 
 import 'bootstrap/dist/css/bootstrap.min.css';
@@ -52,7 +51,7 @@ const Home = () => {
   const navigate = useNavigate();
 
   const handleGoToLogin = () => {
-    navigate('/login', { replace: true })
+    navigate('/signup', { replace: true })
   }
 
   return (

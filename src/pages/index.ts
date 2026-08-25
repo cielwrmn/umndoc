@@ -9,5 +9,6 @@ import AssignmentManagement from './AssignmentManagement'
 import JobRoleManagement from './JobRoleManagement'
 import BPHManagement from './BPHManagement'
 import ComingSoon from './ComingSoon'
+import { SignUp }  from './SignUp'
 
-export { Home, Login, NotFound, UserManagement, Dashboard, CrewManagement, Register,AssignmentManagement, JobRoleManagement, BPHManagement, ComingSoon }
+export { Home, Login, NotFound, UserManagement, Dashboard, CrewManagement, Register,AssignmentManagement, JobRoleManagement, BPHManagement, ComingSoon, SignUp }
