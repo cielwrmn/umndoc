@@ -6,7 +6,8 @@ import {
   Dashboard, 
   Home,
   JobRoleManagement, 
-  Login, 
+  Login,
+  SignUp,
   NotFound, 
   Register, 
   UserManagement,
@@ -18,6 +19,7 @@ const MainRoutes = () => (
   <Routes>
     {/* 1. PUBLIC ROUTES - HARUS DULUAN */}
     <Route path="/" element={<Home />} />
+    <Route path="/signup" element={<SignUp />} />
     <Route path="/login" element={<Login />} />
     <Route path="/register" element={<Register />} />
     

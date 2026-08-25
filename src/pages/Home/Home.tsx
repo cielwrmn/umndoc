@@ -1,12 +1,12 @@
-import './Home.scss';
-
 import React, { useState, useEffect } from 'react';
 import { Container, Row, Col } from 'react-bootstrap';
 
 import MainNavbar from '../../components/HomeNavBar/Navbar';
 import Footer from '../../components/Footer/Footer';
-import { Link } from 'react-router-dom';
+import { useNavigate } from 'react-router-dom';
+
 import 'bootstrap/dist/css/bootstrap.min.css';
+import './Home.scss';
 
 // importing photos from assets folder
 import videoIcon from '../../assets/icons/1-video.png';
@@ -27,6 +27,16 @@ const Home = () => {
   const [typewriterText, setTypewriterText] = useState('');
   const fullText = "UMN Documentation...";
 
+  // useEffect to handle alert for mobile device usage
+  useEffect(() => {
+        // check if screen width is less than 768 px
+        const isMobile = window.innerWidth <= 768;
+        if (isMobile){
+            alert("This Website isn't compatible for viewing from mobile devices yet. Please switch to your desktop device instead.");
+            
+        }
+    }, []);
+
   // useEffect to handle the typing effect
   useEffect(() => {
     let i = 0;
@@ -41,12 +51,18 @@ const Home = () => {
         timeoutId = setTimeout(typeWriter, speed);
       }
     };
-
     typeWriter();
 
     // cleanup function to prevent memory leaks
     return () => clearTimeout(timeoutId);
   }, []);
+
+  // rerouting
+  const navigate = useNavigate();
+
+  const handleGoToLogin = () => {
+    navigate('/signup', { replace: true })
+  }
 
   return (
   <>
@@ -55,7 +71,7 @@ const Home = () => {
     {/* Hero Section */}
     <section id="home" className="container-md homeBackground">
         <div className="title">
-            <h2 id="homeTxt" className="heading2 homeText" ></h2>
+            <h2 id="homeTxt" className="heading2 homeText" >{typewriterText}</h2>
             <h1 className="titleText fadeIn">#BUKANDOKUMBIASA</h1>
         </div>
     </section>
@@ -260,7 +276,7 @@ const Home = () => {
                 </Col>
                 <Col md={6} className="crew ctaContent">
                     <h3 className="heading3">Join Us</h3>
-                    <a href="/crewmember" className="ctaButton">CREW MEMBER</a>
+                    <a onClick={handleGoToLogin} className="ctaButton">CREW MEMBER</a>
                 </Col>
             </Row>
         </Container>
